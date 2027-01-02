@@ -4,6 +4,10 @@
 
 _????-??-??_
 
+ * Fix `BestBinaryNumericSplit` skipping the last valid split point for
+   classification, where the right child would have exactly `minimumLeafSize`
+   points (#4306).
+
  * Add `SEFR` classifier, a hyperparameter-free linear classifier with
    linear-time and incremental training (#4251).
 
